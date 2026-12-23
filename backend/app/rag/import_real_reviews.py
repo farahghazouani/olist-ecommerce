@@ -4,7 +4,7 @@ import zipfile
 import pandas as pd
 from app.database import get_db
 
-ZIP_PATH = r"C:\Users\Farouha\Downloads\olist_order_reviews_dataset.csv.zip"
+ZIP_PATH = os.getenv("REVIEWS_ZIP", "olist_order_reviews_dataset.csv.zip")
 CSV_FILENAME = "olist_order_reviews_dataset.csv"
 
 DATE_COLUMNS = ["review_creation_date", "review_answer_timestamp"]
